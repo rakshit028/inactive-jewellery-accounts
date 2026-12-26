@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inactive jewellery accounts</title>
+<meta name="description" content="YouTube channels and Instagram accounts about jewellery that stopped posting about five years ago or more, sorted into silver and not silver.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#EDF0F1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/ysabeau-office-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/data.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#list">Skip to the list</a>
+
+<header class="top" id="top">
+  <div class="intro">
+    <h1>Inactive jewellery accounts</h1>
+    <p><span id="total">1,072</span> YouTube channels and Instagram accounts that stopped posting about five years ago or more. Each one is marked silver or not, with the reason.</p>
+  </div>
+  <fieldset class="silver" id="silver">
+    <legend>Silver or not</legend>
+    <p class="hint" id="hint" aria-live="polite"></p>
+  </fieldset>
+</header>
+
+<section class="years" aria-label="Year of the last post">
+  <div class="bars" id="bars" role="group" aria-label="Choose one or more years"></div>
+  <p class="yearnote"><span>Year of the last post. The longer an account has been quiet, the darker its colour, like silver left to tarnish. Choose a year to see only those accounts.</span> <button type="button" class="text" id="clearYears" hidden>Show all years</button></p>
+</section>
+
+<main id="list" tabindex="-1">
+  <div class="tools" id="tools" role="search">
+    <div class="find">
+      <label for="q">Search</label>
+      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Name, place or website">
+    </div>
+    <fieldset class="seg" id="on"><legend>Where they posted</legend></fieldset>
+    <fieldset class="seg" id="where"><legend>Based in</legend></fieldset>
+    <div class="pick">
+      <label for="place">City or country</label>
+      <select id="place"></select>
+    </div>
+    <div class="pick sortpick">
+      <label for="sort">Sort by</label>
+      <select id="sort">
+        <option value="silver">Silver first</option>
+        <option value="followers">Most followers</option>
+        <option value="oldest">Quiet the longest</option>
+        <option value="newest">Quiet the shortest</option>
+        <option value="posts">Most videos or posts</option>
+        <option value="name">Name</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="result">
+    <h2 id="count" aria-live="polite"></h2>
+    <button type="button" class="text" id="clear" hidden>Clear filters</button>
+    <a class="text jump" href="#top">Change filters</a>
+    <button type="button" class="plain" id="save">Download<span class="wide"> this list</span></button>
+  </div>
+
+  <table>
+    <caption class="vh">Inactive jewellery accounts. Account links open in a new tab.</caption>
+    <thead><tr id="heads"></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="none" id="none" hidden>No account matches all of these filters. <button type="button" class="text" id="clear2">Clear filters</button></p>
+  <noscript><p class="none">This list needs JavaScript. Turn it on in your browser settings and reload the page.</p></noscript>
+</main>
+
+<section class="notes" aria-labelledby="notesTitle">
+  <h2 id="notesTitle">How the list was checked</h2>
+  <dl>
+    <div><dt>Inactive</dt><dd>Checked on 26 December 2026. Every YouTube channel has at least 5 videos and no upload since 26 December 2021. Every Instagram account has at least 5 posts and none since June 2022. Instagram Stories can’t be seen without logging in, so an account may still post those.</dd></div>
+    <div><dt>Silver</dt><dd>The labels come from names, descriptions, tags, and up to 100 video titles or 50 posts for each account. Where the text said too little, the pictures were used. Silver plating, German silver, oxidised fashion jewellery and silver as a colour do not count as silver.</dd></div>
+    <div><dt>Place</dt><dd>Most accounts don’t list a country, so the place was worked out from addresses, phone codes, websites and brand names. Accounts with no clue at all are under “Outside India”, marked “Not stated”, and a few of those may be Indian.</dd></div>
+    <div><dt>Websites</dt><dd>These are shown as plain text because some old addresses may now belong to someone else.</dd></div>
+  </dl>
+</section>
+</body>
+</html>
